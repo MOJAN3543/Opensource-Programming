@@ -2,6 +2,7 @@ from flask import Flask
 
 app = Flask(__name__)
 
+# Main Route
 @app.route("/")
 def index():
     return "Welcome to My Development Journal API!"
